@@ -14,7 +14,7 @@ others. Each item keeps its own licence.
 | [SheetJS Community Edition](https://sheetjs.com/) (`xlsx`) 0.20.3 | Apache-2.0 | `vendors/js/LICENSE-xlsx.txt`; header in `vendors/js/xlsx-0.20.3.full.min.js` |
 | [smol-toml](https://github.com/squirrelchat/smol-toml) 1.9.0 | BSD-3-Clause | `vendors/js/smol-toml-1.9.0/LICENSE`; headers in its files |
 | [FileSaver.js](https://github.com/eligrey/FileSaver.js) | MIT | `vendors/js/FileSaver.min.js` |
-| [jsQR](https://github.com/cozmo/jsQR) 1.4.0, its `dist/jsQR.js` unmodified, for reading the phones' codes in `cyklar.html` where the browser has no `BarcodeDetector` | Apache-2.0 | `vendors/js/LICENSE-jsQR.txt` |
+| [jsQR](https://github.com/cozmo/jsQR) 1.4.0, its `dist/jsQR.js` unmodified, for reading the phones' codes in `cyklar.html` and `premiar.html` where the browser has no `BarcodeDetector` | Apache-2.0 | `vendors/js/LICENSE-jsQR.txt` |
 | [OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) (ported to JavaScript, and from there to Python; and the coefficients of Verner's pairs in `pylab/py/plab/vernertab.py`) | MIT | `resources/js/ode/julia/LICENSE`, `kompartment/src/ode/julia/LICENSE`, `kompartment/python/kompartment/engine/solvers/julia/LICENSE`; header of `pylab/py/plab/vernertab.py` |
 | [Krylov.jl](https://github.com/JuliaSmoothOptimizers/Krylov.jl) (its GMRES, ported to JavaScript and Python) | MPL-2.0 | headers in `resources/js/ode/julia/core/krylov.js` (and its copies in `kompartment/src/ode/julia/core/` and `resources/js/ode-julia.js`), `kompartment/python/kompartment/engine/solvers/julia/krylov.py` |
 | [GlobalSensitivity.jl](https://github.com/SciML/GlobalSensitivity.jl) (ported to JavaScript, and from there to Python), with the parts of [KernelDensity.jl](https://github.com/JuliaStats/KernelDensity.jl), [Interpolations.jl](https://github.com/JuliaMath/Interpolations.jl) and [ComplexityMeasures.jl](https://github.com/JuliaDynamics/ComplexityMeasures.jl) its methods use; `smui/py/smui/sensitivity.py` ports measures from the JavaScript | MIT | `kompartment/src/domain/gsa.LICENSE`, `kompartment/python/kompartment/stats/gsa.LICENSE`, `smui/LICENSE` |
@@ -47,11 +47,31 @@ from `@tesseract.js-data`) are fetched too, pinned and checked against their
 hashes. When the open model is chosen in `svensk_text.html`, Transformers.js
 3.8.1 (Apache-2.0) with ONNX Runtime Web (MIT) and the Helsinki-NLP group's
 OPUS-MT English–Swedish model (Apache-2.0, in the browser build
-`Xenova/opus-mt-en-sv` on Hugging Face) are fetched too. When a visitor
+`Xenova/opus-mt-en-sv` on Hugging Face) are fetched too. When the singer of
+a music file is turned down in `karaoke.html`, ONNX Runtime Web 1.31.1 (MIT)
+and the two networks of Spleeter's two-stem model (Deezer Research; its code
+and trained models are under the MIT licence), as the sherpa-onnx project
+exported them to ONNX (`csukuangfj/sherpa-onnx-spleeter-2stems` on Hugging
+Face), are fetched too, pinned and checked against their hashes. When a
+visitor chooses Demucs for that in place of Spleeter, ONNX Runtime Web
+1.31.1's build for WebGPU (MIT) and Demucs's model htdemucs (Meta), as
+exported to ONNX at `Ghilda/htdemucs-onnx` on Hugging Face, are fetched in
+their place, pinned and checked likewise. Demucs's code is under the MIT
+licence; of its trained model its author writes that "the license of the
+weights is not clear", some of the music it was trained on having been for
+research only, while the export's page marks it MIT. It is therefore fetched
+for nobody who has not chosen it, and the page says there what its author
+says. When a visitor
 opens files from Google Drive in `rb.html`, Google's sign-in (Google Identity
 Services) and the Google Picker are loaded from Google, under Google's terms;
-they have no fixed version, so they cannot be pinned. They are fetched by
-the visitor's browser from their publishers and are not redistributed here.
+they have no fixed version, so they cannot be pinned. When a game in
+`premiar.html` shows its first music video, or the first trailer or video of a
+list the players have written, or a song from YouTube is
+picked in `karaoke.html`, YouTube's player and its
+IFrame Player API are loaded from YouTube, under YouTube's Terms of Service
+(https://www.youtube.com/t/terms); they have no fixed version either. They
+are fetched by the visitor's browser from their publishers and are not
+redistributed here.
 
 ## Work followed, not copied
 
@@ -82,9 +102,20 @@ the visitor's browser from their publishers and are not redistributed here.
   parameter much larger than the other, or one at most 1, the sums of
   incomplete gamma functions and the series of Algorithm 708
   (A. R. DiDonato and A. H. Morris, *ACM Transactions on Mathematical
-  Software* 18, 1992); and the random numbers, xoshiro128** (D. Blackman and
-  S. Vigna, 2021). Each is cited in the file that uses it. The code is
-  written for this site; none is copied from an implementation.
+  Software* 18, 1992); the random numbers, xoshiro128** (D. Blackman and
+  S. Vigna, 2021); draws with a rank correlation, the reordering of R. L. Iman
+  and W. J. Conover (*Communications in Statistics – Simulation and
+  Computation* 11, 1982), with K. Pearson's relation between the correlation
+  of normal scores and that of ranks (1907), the nearest correlation matrix by
+  alternating projections (N. J. Higham, *IMA Journal of Numerical Analysis*
+  22, 2002), and the correlations nobody gave by covariance selection
+  (A. P. Dempster, *Biometrics* 28, 1972); how sure a fit is, the parametric
+  bootstrap (W. Stute, W. González Manteiga and M. Presedo Quindimil,
+  *Metrika* 40, 1993; A. C. Davison and D. V. Hinkley, *Bootstrap Methods and
+  Their Application*, 1997); and fits to percentiles, the measure of the
+  Sheffield Elicitation Framework (J. E. Oakley and A. O'Hagan). Each is
+  cited in the file that uses it. The code is written for this site; none is
+  copied from an implementation.
 
 ## Data
 
@@ -184,6 +215,24 @@ the visitor's browser from their publishers and are not redistributed here.
 - **Map tiles** are © OpenStreetMap contributors (ODbL) via Jawg Maps;
   **transit data** are from Trafiklab (CC BY) and Trafikverket. Both are
   credited on the pages that use them.
+- **Places and addresses that a visitor looks up** in `proj.html` come from
+  Wikidata (https://www.wikidata.org/, CC0) and from OpenStreetMap,
+  © OpenStreetMap contributors, under the Open Database License
+  (https://www.openstreetmap.org/copyright), by way of the Nominatim server of
+  the OpenStreetMap Foundation and under its usage policy
+  (https://operations.osmfoundation.org/policies/nominatim/). None of it is
+  included here; OpenStreetMap is credited beside its answers.
+- **The film list of `premiar.html`** (`premiar/js/premiar-deck.js`: titles,
+  years, and where each film's trailer is) is made by
+  `premiar/scripts/build-deck.py` from Wikidata (https://www.wikidata.org/,
+  CC0), the Internet Archive's catalogue of its film-trailer collection and
+  Wikimedia Commons' list of its files. No trailer is included: the page plays
+  them from the Internet Archive and Wikimedia Commons as the players watch.
+  Its **song list** (`premiar/js/premiar-music.js`: titles, performers, years
+  and the ids of the songs' music videos on YouTube) is made by
+  `premiar/scripts/build-music.py` from Wikidata (CC0), with the videos'
+  titles and lengths asked of YouTube. No video is included: the page plays
+  them in YouTube's own player.
 - **Sweden's territory and local SWEREF 99 zones**
   (`proj/js/sweref99-zones.js`, which `proj.html` draws and tests points
   against) are made by `proj/scripts/gen-sweref99-zones.py` from Lantmäteriet's
@@ -198,4 +247,6 @@ the visitor's browser from their publishers and are not redistributed here.
   `proj/data/marine-regions-sweden.json`.
 - **Swedish taxonomy and SRU field definitions** (`arsred-taxonomi.js`,
   `sru-data.js`) are generated from Bolagsverket's and Skatteverket's public
-  specifications.
+  specifications. The accounts' rows in `sru-data.js`, and in
+  `arsred-taxonomi.js` those that the taxonomy's own table lacks, are from the
+  mapping tables that BAS publishes (https://www.bas.se/kontoplaner/sru/).

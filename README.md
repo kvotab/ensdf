@@ -3,7 +3,9 @@
 An interactive chart of nuclides drawn from the Evaluated Nuclear Structure
 Data File (ENSDF): half-lives, decay modes, Q-values, level schemes and decay
 radiation for every nuclide, and the whole decay chain from any radionuclide.
-Open another ENSDF release to switch database.
+The By energy view turns the decay data round: type the energy of a γ ray or an
+α particle, and it lists the nuclides that give one off. Open another ENSDF
+release to switch database.
 
 **On the web:** <https://kvotab.se/ensdf.html>
 
