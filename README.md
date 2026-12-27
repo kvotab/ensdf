@@ -5,11 +5,15 @@ Data File (ENSDF): half-lives, decay modes, Q-values, level schemes and decay
 radiation for every nuclide, and the whole decay chain from any radionuclide.
 The Decay scheme view draws how one decays, level by level, with the γ rays
 between the levels, and the Radiation tab draws its lines, by itself or with
-its short-lived daughters. The Find nuclides view turns the data round: it
-lists the nuclides that give off a γ ray or an α particle of an energy typed,
-those of a half-life and a way of decay, and those whose data differ from ICRP
-Publication 107 or another release. Open another ENSDF release to switch
-database.
+its short-lived daughters. The Inventory tab follows an amount of one nuclide,
+or of several together, through time. The Find nuclides view turns the data
+round: it lists the nuclides that give off a γ ray or an α particle of an
+energy typed, those behind the peaks of a whole spectrum, those of a half-life
+and a way of decay, and those whose data differ from ICRP Publication 107 or
+another release; and it sets a list of the reader's own nuclides side by side,
+with the lines of them all as a library for a program that reads spectra. What
+is on show can be saved as a picture, a workbook or a CSV file, printed, and
+sent as a link. Open another ENSDF release to switch database.
 
 **On the web:** <https://kvotab.se/ensdf.html>
 

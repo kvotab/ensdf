@@ -12,6 +12,8 @@ others. Each item keeps its own licence.
 | [Cytoscape.js](https://js.cytoscape.org/) | MIT | header in `vendors/js/cytoscape.umd.js` |
 | [jsTree](https://www.jstree.com/) | MIT | header in `vendors/js/jstree.min.js`; theme in `vendors/css/jstree/` |
 | [SheetJS Community Edition](https://sheetjs.com/) (`xlsx`) 0.20.3 | Apache-2.0 | `vendors/js/LICENSE-xlsx.txt`; header in `vendors/js/xlsx-0.20.3.full.min.js` |
+| [JSZip](https://stuk.github.io/jszip/) 3.10.1, its `dist/jszip.min.js` unmodified, for `zoterify.html` | MIT or GPLv3; used under MIT | `vendors/js/LICENSE-jszip.txt`; header in `vendors/js/jszip-3.10.1.min.js` |
+| [sql.js](https://github.com/sql-js/sql.js) 1.14.2, its `dist/sql-wasm.min.js` and `sql-wasm.wasm` unmodified, with [SQLite](https://sqlite.org/) in it, for `zoterify.html` and `skbref.html` | MIT; SQLite is in the public domain | `vendors/js/sql.js-1.14.2/LICENSE` |
 | [smol-toml](https://github.com/squirrelchat/smol-toml) 1.9.0 | BSD-3-Clause | `vendors/js/smol-toml-1.9.0/LICENSE`; headers in its files |
 | [FileSaver.js](https://github.com/eligrey/FileSaver.js) | MIT | `vendors/js/FileSaver.min.js` |
 | [jsQR](https://github.com/cozmo/jsQR) 1.4.0, its `dist/jsQR.js` unmodified, for reading the phones' codes in `cyklar.html` and `premiar.html` where the browser has no `BarcodeDetector` | Apache-2.0 | `vendors/js/LICENSE-jsQR.txt` |
@@ -25,7 +27,7 @@ others. Each item keeps its own licence.
 | Error-function coefficients in `resources/js/erf.js` | Boost Software License 1.0 (John Maddock) | header in the file |
 | CALERF (`resources/js/erf.f`, `erf.js`; its coefficients also in `distributions/js/special.js`, and those of its first interval in `kompartment/src/parser/functions.js` and `kompartment/python/kompartment/stats/_normal.py`) | public domain (W. J. Cody, Netlib SPECFUN) | header in the file |
 | Sobol direction numbers of Joe and Kuo (the first 16 dimensions of `new-joe-kuo-6.21201`, in `distributions/js/sampling.js`) | BSD-style (Frances Y. Kuo and Stephen Joe, 2008) | `distributions/js/sobol.LICENSE` |
-| [IBM Plex](https://github.com/IBM/plex) Sans 1.1.0 and Mono 2.5.0, IBM's split WOFF2 files, unmodified (`vendors/font/ibm-plex-sans/`, `vendors/font/ibm-plex-mono/`) | SIL Open Font License 1.1 | `LICENSE.txt` in each folder |
+| [IBM Plex](https://github.com/IBM/plex) Sans 1.1.0 and Mono 2.5.0, IBM's split WOFF2 files, unmodified (`vendors/font/ibm-plex-sans/`, `vendors/font/ibm-plex-mono/`); a report saved from `distributions.html` holds those it is set in, whole, and names their licence | SIL Open Font License 1.1 | `LICENSE.txt` in each folder |
 | [PHREEQC](https://www.usgs.gov/software/phreeqc-version-3) (IPhreeqc 3.8.6-17100, by D.L. Parkhurst and C.A.J. Appelo, U.S. Geological Survey), compiled unchanged to WebAssembly by `scripts/build-phreeqc-wasm.sh`, with its database `phreeqc.dat`, for `rtm.html` (`vendors/phreeqc/`) | public domain (USGS user rights notice) | `vendors/phreeqc/NOTICE`; `vendors/phreeqc/README.md` names the original distribution and its checksum |
 | Rawengulk Sans (no longer used by any page) | SIL Open Font License 1.1 | `vendors/font/SIL Open Font License.txt` |
 
@@ -33,7 +35,8 @@ others. Each item keeps its own licence.
 
 jQuery and jQuery UI (MIT), MathJax (Apache-2.0), Leaflet (BSD-2-Clause),
 SortableJS (MIT), h5wasm (BSD-3-Clause), JSZip (MIT/GPLv3 dual), pdf.js
-(Apache-2.0), sql.js (MIT, with SQLite, public domain), h5wasm-plugins (ISC;
+(Apache-2.0), sql.js (MIT, with SQLite, public domain) only for a copy of
+`zoterify.html` or `skbref.html` opened from the disk, h5wasm-plugins (ISC;
 the compression libraries it is built from keep their own licences) only when
 an HDF5 file in `rb.html` or `smui.html` needs one of its decompressors, and
 Pyodide (MPL-2.0) with the CPython (PSF), NumPy and SciPy (BSD-3-Clause)
